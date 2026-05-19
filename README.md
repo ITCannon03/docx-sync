@@ -22,7 +22,7 @@ Follow these steps to deploy and run the automation engine locally:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/azure-file-sync.git
+   git clone https://github.com/ITCannon03/docx-sync.git
    cd azure-file-sync
    ```
 
